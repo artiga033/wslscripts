@@ -10,5 +10,5 @@ at the comments you may figure it out quickly.
 | Name                                        | Description                                                                                                                             |
 |---------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
 | [mount-external-vhd](./mount-external-vhd/) | Attach an external VHD/VHDX to the WSL instance on boot and mount it (e.g., as your home directory). Requires systemd.                 |
-| [ssh-agent-replay](./ssh-agent-replay/)     | Relay the Windows ssh-agent into WSL using npiperelay and socat. Requires systemd.                                                      |
+| [ssh-agent-relay](./ssh-agent-relay/)       | Relay the Windows ssh-agent into WSL using npiperelay and socat. Requires systemd.                                                      |
 

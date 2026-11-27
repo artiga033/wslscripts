@@ -4,6 +4,9 @@ Description=WSL Relay SSH Agent
 [Service]
 Type=simple
 ExecStart=/usr/local/sbin/wsl-ssh-agent-relay.sh
+SuccessExitStatus=143
+Restart=on-failure
+RestartSec=1s
 
 [Install]
 WantedBy=default.target
